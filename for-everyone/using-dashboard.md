@@ -87,4 +87,4 @@ Browse what Kronus knows. If something looks outdated or wrong, flag it for corr
 
 ---
 
-[kronus.tech](https://kronus.tech) · [GitHub](https://github.com/kronus-tech/kronus) · [LinkedIn](https://www.linkedin.com/in/parik-ahlawat/)
+[kronus.tech](https://kronus.tech) · [GitHub](https://github.com/kronus-tech/docs) · [LinkedIn](https://www.linkedin.com/in/parik-ahlawat/)

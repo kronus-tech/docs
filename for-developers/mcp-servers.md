@@ -179,4 +179,4 @@ Then set `GITHUB_TOKEN` in your shell profile or a local `.env` file.
 
 ---
 
-[kronus.tech](https://kronus.tech) · [GitHub](https://github.com/kronus-tech/kronus) · [LinkedIn](https://www.linkedin.com/in/parik-ahlawat/)
+[kronus.tech](https://kronus.tech) · [GitHub](https://github.com/kronus-tech/docs) · [LinkedIn](https://www.linkedin.com/in/parik-ahlawat/)

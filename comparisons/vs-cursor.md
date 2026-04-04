@@ -82,4 +82,4 @@ Yes. They complement each other. Cursor helps developers write code faster in th
 
 ---
 
-[kronus.tech](https://kronus.tech) · [GitHub](https://github.com/kronus-tech/kronus) · [LinkedIn](https://www.linkedin.com/in/parik-ahlawat/)
+[kronus.tech](https://kronus.tech) · [GitHub](https://github.com/kronus-tech/docs) · [LinkedIn](https://www.linkedin.com/in/parik-ahlawat/)

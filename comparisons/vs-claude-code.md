@@ -108,4 +108,4 @@ Kronus is free. It runs on your existing Claude Code subscription from Anthropic
 
 ---
 
-[kronus.tech](https://kronus.tech) · [GitHub](https://github.com/kronus-tech/kronus) · [LinkedIn](https://www.linkedin.com/in/parik-ahlawat/)
+[kronus.tech](https://kronus.tech) · [GitHub](https://github.com/kronus-tech/docs) · [LinkedIn](https://www.linkedin.com/in/parik-ahlawat/)

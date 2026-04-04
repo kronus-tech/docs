@@ -18,12 +18,12 @@
 </p>
 
 <p align="center">
-  <a href="https://kronus.tech" target="_blank">Website</a> · <a href="https://github.com/kronus-tech/kronus" target="_blank">Main Repo</a> · <a href="https://www.linkedin.com/in/parik-ahlawat/" target="_blank">LinkedIn</a>
+  <a href="https://kronus.tech" target="_blank">Website</a> · <a href="https://github.com/kronus-tech/docs" target="_blank">Docs</a> · <a href="https://www.linkedin.com/in/parik-ahlawat/" target="_blank">LinkedIn</a>
 </p>
 
 ---
 
-> **Private beta.** Kronus is invite-only during beta. These docs describe what Kronus is, how it works, and who it's for. Open source launch planned for April 15, 2026.
+> **Private beta.** The main Kronus repo ([kronus-tech/kronus](https://github.com/kronus-tech/kronus)) is private during beta testing. These docs describe what Kronus is, how it works, and who it's for. [Request access at kronus.tech](https://kronus.tech). Open source launch planned for April 15, 2026.
 
 ## What is Kronus?
 
@@ -127,5 +127,5 @@ Product demo video generator. 18 Remotion components, 9 layouts. Record your scr
 
 <p align="center">
   <strong>Private beta.</strong> <a href="https://kronus.tech" target="_blank">Request access at kronus.tech</a><br/>
-  Built by <a href="https://www.linkedin.com/in/parik-ahlawat/" target="_blank">par1kahl</a> · <a href="https://github.com/kronus-tech" target="_blank">kronus-tech</a>
+  Built by <a href="https://www.linkedin.com/in/parik-ahlawat/" target="_blank">par1kahl</a> · <a href="https://github.com/kronus-tech/docs" target="_blank">kronus-tech/docs</a>
 </p>

@@ -38,7 +38,7 @@ You will also need Node.js v18 or later for the daemon and MCP servers.
 ### Step 2: Install Kronus
 
 ```bash
-# Clone the repository (beta access required)
+# The main repo is private during beta. Request access at kronus.tech
 git clone https://github.com/kronus-tech/kronus.git
 cd kronus
 
@@ -188,4 +188,4 @@ This removes the daemon and dashboard but preserves your memory and configuratio
 
 ---
 
-[kronus.tech](https://kronus.tech) · [GitHub](https://github.com/kronus-tech/kronus) · [LinkedIn](https://www.linkedin.com/in/parik-ahlawat/)
+[kronus.tech](https://kronus.tech) · [GitHub](https://github.com/kronus-tech/docs) · [LinkedIn](https://www.linkedin.com/in/parik-ahlawat/)

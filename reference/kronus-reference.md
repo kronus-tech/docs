@@ -190,7 +190,7 @@ All of them. Kronus runs Claude Code natively. Full terminal access, file system
 Skills are lightweight, single-command workflows. Examples: /test-gen generates tests for a file, /secret-scan checks for hardcoded credentials, /upwork-proposal writes a cover letter. Skills are cost-routed to the cheapest model that can handle them. They are personalized per user during setup.
 
 **Is it open source?**
-The public repo is at github.com/kronus-tech/kronus. The core system architecture and documentation are available there.
+The main repo (kronus-tech/kronus) is private during beta. Documentation is public at github.com/kronus-tech/docs. Request access at kronus.tech.
 
 **How do I get access?**
 Kronus is in open source. Access is invite-only. You can request a demo through the website. Setup calls are available for $200 (45 minutes) to get fully configured.
