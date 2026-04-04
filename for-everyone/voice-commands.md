@@ -74,4 +74,4 @@ A future update will add voice input directly to the dashboard. You'll be able t
 
 ---
 
-[Request Beta Access](https://kronus.tech) · [GitHub](https://github.com/kronus-tech) · [Twitter/X](https://x.com/kronus-tech)
+[kronus.tech](https://kronus.tech) · [GitHub](https://github.com/kronus-tech/kronus) · [LinkedIn](https://www.linkedin.com/in/parik-ahlawat/)

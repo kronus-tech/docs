@@ -188,4 +188,4 @@ Use this data to identify opportunities. If a sonnet-tier skill could work with 
 
 ---
 
-[Request Beta Access](https://kronus.tech) · [GitHub](https://github.com/kronus-tech) · [Twitter/X](https://x.com/kronus-tech)
+[kronus.tech](https://kronus.tech) · [GitHub](https://github.com/kronus-tech/kronus) · [LinkedIn](https://www.linkedin.com/in/parik-ahlawat/)

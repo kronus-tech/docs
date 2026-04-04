@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://kronus.tech">Website</a> · <a href="https://github.com/kronus-tech/kronus">Main Repo</a> · <a href="https://x.com/par1kahl">Twitter</a>
+  <a href="https://kronus.tech" target="_blank">Website</a> · <a href="https://github.com/kronus-tech/kronus" target="_blank">Main Repo</a> · <a href="https://www.linkedin.com/in/parik-ahlawat/" target="_blank">LinkedIn</a>
 </p>
 
 ---
@@ -126,6 +126,6 @@ Product demo video generator. 18 Remotion components, 9 layouts. Record your scr
 ---
 
 <p align="center">
-  <strong>Private beta.</strong> <a href="https://kronus.tech">Request access at kronus.tech</a><br/>
-  Built by <a href="https://x.com/par1kahl">@par1kahl</a> · <a href="https://github.com/kronus-tech">kronus-tech</a>
+  <strong>Private beta.</strong> <a href="https://kronus.tech" target="_blank">Request access at kronus.tech</a><br/>
+  Built by <a href="https://www.linkedin.com/in/parik-ahlawat/" target="_blank">par1kahl</a> · <a href="https://github.com/kronus-tech" target="_blank">kronus-tech</a>
 </p>

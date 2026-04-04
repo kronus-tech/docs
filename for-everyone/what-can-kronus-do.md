@@ -170,4 +170,4 @@ Ready to try it? Start with these two guides:
 
 ---
 
-[Request Beta Access](https://kronus.tech) · [GitHub](https://github.com/kronus-tech) · [Twitter/X](https://x.com/kronus-tech)
+[kronus.tech](https://kronus.tech) · [GitHub](https://github.com/kronus-tech/kronus) · [LinkedIn](https://www.linkedin.com/in/parik-ahlawat/)

@@ -188,4 +188,4 @@ This removes the daemon and dashboard but preserves your memory and configuratio
 
 ---
 
-[Request Beta Access](https://kronus.tech) · [GitHub](https://github.com/kronus-tech) · [Twitter/X](https://x.com/kronus-tech)
+[kronus.tech](https://kronus.tech) · [GitHub](https://github.com/kronus-tech/kronus) · [LinkedIn](https://www.linkedin.com/in/parik-ahlawat/)

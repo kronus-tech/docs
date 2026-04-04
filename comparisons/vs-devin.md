@@ -64,4 +64,4 @@ Devin is an autonomous agent that works alone. Kronus is a second brain that wor
 
 ---
 
-[Request Beta Access](https://kronus.tech) · [GitHub](https://github.com/kronus-tech) · [Twitter/X](https://x.com/kronus-tech)
+[kronus.tech](https://kronus.tech) · [GitHub](https://github.com/kronus-tech/kronus) · [LinkedIn](https://www.linkedin.com/in/parik-ahlawat/)
